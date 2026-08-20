@@ -25,10 +25,6 @@ The project includes:
 - evaluation through Accuracy, Precision, Recall, Confusion Matrix, and Classification Report;
 - feature importance analysis to interpret the model's predictions.
 
-The selected **Decision Tree with depth 5** achieved approximately **0.80 validation accuracy** and **0.81 test accuracy**, substantially outperforming the baseline of approximately **0.62**.
-
-Feature importance analysis identified **Sex** as the strongest predictor, followed by **Age** and **Pclass**, while the port of embarkation had considerably less influence.
-
 ### Dataset
 
 The project uses passenger demographic and travel information from the Titanic dataset, including variables such as **Sex, Age, Pclass, Embarked, and Survived**.
@@ -75,10 +71,6 @@ Il progetto comprende:
 - tuning della profondità del Decision Tree attraverso il validation set;
 - valutazione tramite Accuracy, Precision, Recall, Confusion Matrix e Classification Report;
 - analisi della feature importance per interpretare le predizioni del modello.
-
-Il **Decision Tree con profondità 5** selezionato raggiunge circa **0,80 di accuracy sul validation set** e **0,81 sul test set**, superando nettamente la baseline di circa **0,62**.
-
-L'analisi della feature importance identifica **Sex** come principale variabile predittiva, seguita da **Age** e **Pclass**, mentre il porto di imbarco mostra un'influenza decisamente inferiore.
 
 ### Dataset
 
