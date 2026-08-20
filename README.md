@@ -43,7 +43,8 @@ The Jupyter Notebook contains the complete Machine Learning workflow, including 
 
 ### Presentation
 
-> 🇬🇧 [View the Presentation in English](Who%20Survived%20the%20Titanic%20(ENG).pdf)  
+> 🇬🇧 [View the Presentation in English](Who%20Survived%20the%20Titanic%20(ENG).pdf)
+>   
 > 🇮🇹 [View the Presentation in Italian](Who%20Survived%20the%20Titanic%20(ITA).pdf)
 
 ### Technologies
@@ -93,7 +94,8 @@ Il Jupyter Notebook contiene l'intero workflow di Machine Learning: esplorazione
 
 ### Presentazione
 
-> 🇬🇧 [Visualizza la Presentazione in Inglese](Who%20Survived%20the%20Titanic%20(ENG).pdf)  
+> 🇬🇧 [Visualizza la Presentazione in Inglese](Who%20Survived%20the%20Titanic%20(ENG).pdf)
+>  
 > 🇮🇹 [Visualizza la Presentazione in Italiano](Who%20Survived%20the%20Titanic%20(ITA).pdf)
 
 ### Tecnologie
